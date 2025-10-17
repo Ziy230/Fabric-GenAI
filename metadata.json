@@ -1,0 +1,5 @@
+{
+  "name": "Copy of AI Tailor Pattern Designer",
+  "description": "An AI-powered application that analyzes fabric images to identify their properties and then generates tailored, aesthetic clothing patterns and designs. Users can upload a fabric, receive a detailed analysis, and explore visually rich design suggestions.",
+  "requestFramePermissions": []
+}
